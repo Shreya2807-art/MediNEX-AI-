@@ -3,7 +3,7 @@
 
 ## 1. Project Title
 
-**MediNEX AI – An AI-Based Multi-Disease Risk Assessment System**
+** AI – An AI-Based Multi-Disease Risk Assessment System**
 
 ## 2. Problem Statement
 
@@ -11,7 +11,7 @@ Chronic diseases such as Chronic Kidney Disease (CKD), Diabetes, and Cardiovascu
 
 However, analyzing different medical parameters and identifying patterns related to multiple diseases can be challenging.
 
-Diagnova AI aims to develop a machine learning-based platform that analyzes user-provided clinical parameters and provides preliminary risk estimates for three diseases: CKD, Diabetes, and Cardiovascular Disease.
+MediNEX AI aims to develop a machine learning-based platform that analyzes user-provided clinical parameters and provides preliminary risk estimates for three diseases: CKD, Diabetes, and Cardiovascular Disease.
 
 The system will also display prediction probabilities and explain which input parameters influenced its predictions.
 
